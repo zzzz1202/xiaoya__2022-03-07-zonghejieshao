@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "2022-03-07-综合介绍",
+  "description": "品牌色修改、多平台课程发布、代码块优化等",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "2022-03-07-综合介绍",
-  "description": "品牌色修改、多平台课程发布、代码块优化等"
+  "cover": "https://static.cleword.cn/uploads/3e625788/h7E57sDiQh-hS1L6NAP69.webp.png"
 }
