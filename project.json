@@ -1,7 +1,7 @@
 {
   "name": "2022-03-07-综合介绍",
   "description": "品牌色修改、多平台课程发布、代码块优化等",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "main": "main",
   "input": "src",
   "output": "out",
