@@ -1,0 +1,208 @@
+{
+  "$kind": "StepPractice",
+  "$id": "version-demo/2022-03-07/分步练习#",
+  "title": "这是一个自定义title",
+  "contents": [
+    {
+      "$kind": "Step",
+      "$id": "version-demo/2022-03-07/分步练习#.contents[0]",
+      "value": [
+        {
+          "text": {
+            "content": "这一穿插的一段文本\n"
+          }
+        },
+        {
+          "shortAnswer": {
+            "title": "简答题",
+            "reviewMark": "问卷1"
+          }
+        },
+        {
+          "image": {
+            "path": "https://res.pandateacher.com/IN1WXN2X1624874814342.png"
+          }
+        },
+        {
+          "radio": {
+            "title": "单选题",
+            "reviewMark": "问卷2",
+            "options": [
+              {
+                "mark": "A",
+                "content": "这是第一个选项"
+              },
+              {
+                "mark": "B",
+                "content": "这是第二个选项"
+              },
+              {
+                "mark": "C",
+                "content": "这是第三个选项"
+              },
+              {
+                "mark": "D",
+                "content": "这是第四个选项"
+              }
+            ]
+          }
+        },
+        {
+          "checkbox": {
+            "title": "多选题",
+            "reviewMark": "问卷3",
+            "options": [
+              {
+                "mark": "A",
+                "content": "这是第一个选项"
+              },
+              {
+                "mark": "B",
+                "content": "这是第二个选项"
+              },
+              {
+                "mark": "C",
+                "content": "这是第三个选项"
+              },
+              {
+                "mark": "D",
+                "content": "这是第四个选项"
+              }
+            ]
+          }
+        },
+        {
+          "text": {
+            "content": "多点文本，填充一下内容\n"
+          }
+        },
+        {
+          "image": {
+            "path": "https://res.pandateacher.com/IN1WXN2X1624874814342.png"
+          }
+        }
+      ]
+    },
+    {
+      "$kind": "Step",
+      "$id": "version-demo/2022-03-07/分步练习#.contents[1]",
+      "value": [
+        {
+          "reviewSurvey": {
+            "title": "尝试回顾以上",
+            "multipleReview": [
+              {
+                "manuscript": "version-demo/2022-01-14-v0.4.27/分步练习",
+                "step": 1,
+                "mark": "问卷1"
+              },
+              {
+                "manuscript": "version-demo/2022-01-14-v0.4.27/分步练习",
+                "step": 1,
+                "mark": "问卷3"
+              },
+              {
+                "manuscript": "version-demo/2022-01-14-v0.4.27/分步练习",
+                "step": 1,
+                "mark": "问卷2"
+              }
+            ],
+            "mark": "回顾1"
+          }
+        },
+        {
+          "reviewSurvey": {
+            "title": "回顾一个回顾",
+            "manuscript": "version-demo/2022-01-14-v0.4.27/分步练习",
+            "step": 1,
+            "reviewMark": "回顾3"
+          }
+        }
+      ]
+    },
+    {
+      "$kind": "Step",
+      "$id": "version-demo/2022-03-07/分步练习#.contents[2]",
+      "value": [
+        {
+          "layout": {
+            "xAxis": "居中",
+            "yAxis": "居中"
+          }
+        },
+        {
+          "text": {
+            "content": "以上尝试了正确的回顾，下边我们尝试一下错误的回顾",
+            "align": "居中"
+          }
+        }
+      ]
+    },
+    {
+      "$kind": "Step",
+      "$id": "version-demo/2022-03-07/分步练习#.contents[3]",
+      "value": [
+        {
+          "reviewSurvey": {
+            "title": "这是一个测试的标题",
+            "manuscript": "version-demo/2022-01-14-v0.4.27/分步练习",
+            "step": 2,
+            "mark": "回顾1"
+          }
+        }
+      ]
+    },
+    {
+      "$kind": "Step",
+      "$id": "version-demo/2022-03-07/分步练习#.contents[4]",
+      "value": [
+        {
+          "layout": {
+            "xAxis": "居中",
+            "yAxis": "居中"
+          }
+        },
+        {
+          "text": {
+            "content": "可以看到，没有回顾到会进行一个提示，所以在创作期间要把这些提示都尽早解决掉",
+            "align": "居中"
+          }
+        }
+      ]
+    },
+    {
+      "$kind": "Submit",
+      "$id": "version-demo/2022-03-07/分步练习#.contents[5]",
+      "value": [
+        {
+          "text": {
+            "content": "上边的头像要上生产用在cleword上打开才能看到，需要可以找我要截图"
+          }
+        },
+        {
+          "text": {
+            "content": "这是一个结算页面"
+          }
+        },
+        {
+          "showSurvey": {
+            "title": "题目展示的回顾",
+            "manuscript": "version-demo/2022-01-14-v0.4.27/分步练习",
+            "step": 1,
+            "mark": "问卷1"
+          }
+        },
+        {
+          "text": {
+            "content": "在来点图片填充一下内容 显得充实"
+          }
+        },
+        {
+          "image": {
+            "path": "https://res.pandateacher.com/IN1WXN2X1624874814342.png"
+          }
+        }
+      ]
+    }
+  ]
+}
