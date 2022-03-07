@@ -112,7 +112,7 @@ $schema: Dialog
           - 以上就是对yaml相关语法展示
           - 目前高亮还支持「javascript」、  「python」、「css」
           - 其他语言将还是以往样式展示
-          - 用法就是在```之后加上语法，上图
+          - 用法就是在```之后加上语言名称，上图
 
     - 图片:
         地址: https://res.pandateacher.com/MVPM8A271646644668194.png
